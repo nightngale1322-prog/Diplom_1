@@ -1,8 +1,0 @@
-allure-pytest==2.15.3
-allure-python-commons==2.15.3
-pluggy==1.6.0
-Pygments==2.19.2
-PySocks==1.7.1
-pytest==9.0.2
-pytest-cov==7.0.0
-requests==2.33.1
